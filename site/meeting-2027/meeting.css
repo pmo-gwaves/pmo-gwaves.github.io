@@ -29,6 +29,8 @@ li::marker {color:#80592e}
 .days caption {text-align:left;padding:16px 12px;background:#ece7ee;color:#44314c}
 .days caption strong {font-size:1.2rem}
 .days td:first-child {width:8em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.days .talk td {vertical-align:top;overflow-wrap:anywhere}
+.days .speaker {display:block;font-size:14px;color:#62496a;margin-bottom:3px}
 .days .break {color:#645d66;background:#f0edeb}
 .days .discussion {color:#48314b;background:#eee7ef}
 @media(max-width:850px){.days {grid-template-columns:1fr}}
@@ -38,5 +40,3 @@ li::marker {color:#80592e}
   .poster-inner {padding:45px 22px 55px}
   article {grid-template-columns:1fr}
 }
-
-.days .session th {text-align:left; font-size:0.95rem; font-weight:600; color:#44314c; background:#f1edf3;}
