@@ -14,6 +14,7 @@ h1 {font-size:clamp(38px,5.4vw,74px);line-height:1.25;font-weight:600;letter-spa
 .info-badge {display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:7px;background:#342934;color:#f4d097;border:1px solid #a48b73}
 .info-badge svg {width:17px;height:17px}
 .meeting-info a {color:white;text-decoration:underline;text-underline-offset:4px}
+.meeting-note {margin:18px 0 0;font-size:14px;line-height:1.75;color:#f3edf5;text-wrap:pretty}
 .credit {position:absolute;right:12px;bottom:9px;color:white;background:#211a27c9;padding:2px 8px;font-size:12px}
 article {max-width:1180px;margin:auto;padding:16px 24px 64px;display:grid;grid-template-columns:1fr 1fr;column-gap:7%}
 article section {border-top:1px solid #bca996;padding:20px 0 0;margin-top:35px;scroll-margin-top:20px}
